@@ -6,3 +6,4 @@ resources:
 
 patches:
   - path: banner-patch.yaml
+  - path: nmo-patch.yaml
