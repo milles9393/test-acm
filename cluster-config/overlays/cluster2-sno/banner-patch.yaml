@@ -1,0 +1,7 @@
+apiVersion: console.openshift.io/v1
+kind: ConsoleNotification
+metadata:
+  name: cluster-banner
+spec:
+  text: "cluster2-infra-sandbox"
+  backgroundColor: "#28743B"

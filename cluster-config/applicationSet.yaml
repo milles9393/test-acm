@@ -1,0 +1,32 @@
+apiVersion: argoproj.io/v1alpha1
+kind: ApplicationSet
+metadata:
+  name: cluster-config
+  namespace: openshift-gitops
+spec:
+  goTemplate: true
+  goTemplateOptions:
+    - missingkey=error
+
+  generators:
+    - git:
+        repoURL: https://github.com/milles9393/test-acm.git
+        revision: main
+        directories:
+          - path: overlays/*
+  template:
+    metadata:
+      name: 'config-{{.path.basenameNormalized}}'
+    spec:
+      project: default
+      source:
+        repoURL: https://github.com/milles9393/test-acm.git
+        targetRevision: main
+        path: '{{.path.path}}'
+      destination:
+        name: '{{.path.basename}}'
+        namespace: openshift-config
+      syncPolicy:
+        automated:
+          prune: true
+          selfHeal: true
