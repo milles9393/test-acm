@@ -13,7 +13,7 @@ spec:
         repoURL: https://github.com/milles9393/test-acm.git
         revision: main
         directories:
-          - path: overlays/*
+          - path: cluster-config/overlays/*
   template:
     metadata:
       name: 'config-{{.path.basenameNormalized}}'
