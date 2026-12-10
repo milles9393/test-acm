@@ -28,6 +28,6 @@ spec:
         namespace: openshift-config
       syncPolicy:
         automated:
-          enabled: false
+          enabled: true
           prune: true
           selfHeal: true
