@@ -3,5 +3,5 @@ kind: ConsoleNotification
 metadata:
   name: cluster-banner
 spec:
-  text: "cluster1 - PROD"
+  text: "cluster1 - PROD/Proxmox"
   backgroundColor: "#743CA0"
