@@ -3,5 +3,5 @@ kind: ConsoleNotification
 metadata:
   name: cluster-banner
 spec:
-  text: "cluster2-infra-sandbox"
+  text: "cluster2-proxmox"
   backgroundColor: "#28743B"
