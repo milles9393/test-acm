@@ -4,4 +4,4 @@ metadata:
   name: node-maintenance-operator
   namespace: openshift-workload-availability
 spec:
-  installPlanApproval: Manual
+  installPlanApproval: Automatic
